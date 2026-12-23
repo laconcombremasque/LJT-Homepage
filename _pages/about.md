@@ -31,9 +31,9 @@ Ph.D. candidate in Computer Science at Hong Kong University of Science and Techn
 
 ## Publications
 
-* **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** — 2025, first author
-* **On the Perception Bottleneck of VLMs for Chart Understanding** — 2025, first author
-* **On the Universal Truthfulness Hyperplane Inside LLMs** — EMNLP 2024, first author
+* **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** — arXiv, 2025 (first author)
+* **On the Perception Bottleneck of VLMs for Chart Understanding** — arXiv, 2025 (first author)
+* **On the Universal Truthfulness Hyperplane Inside LLMs** — EMNLP 2024 (first author)
 * **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** — ICML 2024
 * **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** — NeurIPS 2023
 * **Composing Parameter-Efficient Modules with Arithmetic Operations** — NeurIPS 2023
